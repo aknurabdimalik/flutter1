@@ -2,9 +2,7 @@ name: users
 description: "Users — a list of users from a REST API, shipped as a signed release APK."
 publish_to: 'none'
 
-# 1.0.0  = versionName  (for PEOPLE: shown in the store and in About)
-# +1     = versionCode  (for the STORE: must go up on EVERY upload)
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.5.0
@@ -22,7 +20,25 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^5.0.0
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
 
 flutter:
   uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/icon.png"
+  remove_alpha_ios: true
+  min_sdk_android: 21
+  adaptive_icon_background: "#3F51B5"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+
+flutter_native_splash:
+  color: "#3F51B5"
+  image: assets/splash/splash.png
+  android_12:
+    color: "#3F51B5"
+    image: assets/splash/android12.png
